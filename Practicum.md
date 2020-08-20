@@ -1,7 +1,3 @@
-# Introducción 
-
-Referente a la data ya mencionada por el [INEC](https://www.ecuadorencifras.gob.ec/empleo-diciembre-2019/) tomada en cuenta desde los años 2015 al 2019 se realizaron encuestas anuales en donde participaron los ecuatorianos de las diferentes etnias de las 4 Regiones aportando en los registros el ingreso laboral, género, edad, área, estado civil, nivel de instrucción, condición actividad, sectorización, grupo ocupación, rama actividad , factor expansión, provincia y cantón al que pertenecen con un identificador único. 
-
 
 # Análisis de las 2 etnias mas nombradas en los campos de de el ingreso laboral, género, área, nivel de instrucción, condición actividad, grupo ocupación y rama actividad 
 
